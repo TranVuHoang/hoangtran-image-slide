@@ -10,5 +10,108 @@
     <!-- Link to Fontawesome Icons Offline -->
     <link rel="stylesheet" href="css/all.css" />
   </head>
-  <body></body>
+  <body>
+    <div class="container">
+      <div class="slide">
+        <!-- image 1 -->
+        <div class="item" style="background: url(./images/img1.png)">
+          <div class="content">
+            <div class="name">Việt Nam</div>
+            <div class="about">
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Velit
+              consequatur similique laboriosam nostrum nobis vitae!
+            </div>
+            <button>Explore More</button>
+          </div>
+        </div>
+
+        <!-- image 2 -->
+        <div class="item" style="background: url(./images/img2.png)">
+          <div class="content">
+            <div class="name">Egypt</div>
+            <div class="about">
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Velit
+              consequatur similique laboriosam nostrum nobis vitae!
+            </div>
+            <button>Explore More</button>
+          </div>
+        </div>
+
+        <!-- image 3 -->
+        <div class="item" style="background: url(./images/img3.png)">
+          <div class="content">
+            <div class="name">Kalahari</div>
+            <div class="about">
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Velit
+              consequatur similique laboriosam nostrum nobis vitae!
+            </div>
+            <button>Explore More</button>
+          </div>
+        </div>
+
+        <!-- image 4 -->
+        <div class="item" style="background: url(./images/img4.png)">
+          <div class="content">
+            <div class="name">Dubai</div>
+            <div class="about">
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Velit
+              consequatur similique laboriosam nostrum nobis vitae!
+            </div>
+            <button>Explore More</button>
+          </div>
+        </div>
+
+        <!-- image 5 -->
+        <div class="item" style="background: url(./images/img5.png)">
+          <div class="content">
+            <div class="name">Kenya</div>
+            <div class="about">
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Velit
+              consequatur similique laboriosam nostrum nobis vitae!
+            </div>
+            <button>Explore More</button>
+          </div>
+        </div>
+
+        <!-- image 6 -->
+        <div class="item" style="background: url(./images/img6.png)">
+          <div class="content">
+            <div class="name">Auckland</div>
+            <div class="about">
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Velit
+              consequatur similique laboriosam nostrum nobis vitae!
+            </div>
+            <button>Explore More</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="btns">
+        <button class="prev">
+          <i class="fas fa-arrow-left"></i>
+        </button>
+        <button class="next">
+          <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- script -->
+    <script defer>
+      let next = document.querySelector(".next");
+      console.log(">>> next:", next);
+      const prev = document.querySelector(".prev");
+      console.log(">>> prev:", prev);
+
+      next.addEventListener("click", () => {
+        let items = document.querySelectorAll(".item");
+        document.querySelector(".slide").appendChild(items[0]);
+      });
+
+      prev.addEventListener("click", () => {
+        let items = document.querySelectorAll(".item");
+        document.querySelector(".slide").prepend(items[items.length - 1]);
+      });
+    </script>
+  </body>
 </html>
